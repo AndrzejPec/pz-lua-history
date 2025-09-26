@@ -6114,4 +6114,6 @@ SurvivorNames_EN = {
     SurvivorName_Sid = "Sid",
     SurvivorName_Porter = "Porter",
     SurvivorName_Leif = "Leif",
+    SurvivorSurname_Arseneau = "Arseneau",
+    SurvivorSurname_Harber = "Harber",
 }

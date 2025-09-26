@@ -611,11 +611,22 @@ function STrapGlobalObject.SpawnDestroyItems(trapType, square, object)
                 if v=="Base.Twine" then
                     spawnItem:setUsedDelta(spawnItem:getUseDelta());
                 end
+                if v=="Base.Wire" then
+                    local roll1 = (ZombRand(5)+1)
+                    local roll2 = (ZombRand(5)+1)
+                    spawnItem:setUsedDelta(math.min(roll1, roll2)/10);
+                end
             end
         else
             local spawnItem = square:AddWorldInventoryItem(item, ZombRand(0.1, 0.5), ZombRand(0.1, 0.5), 0);
             if item=="Base.Twine" then
                 spawnItem:setUsedDelta(spawnItem:getUseDelta());
+            end
+
+            if item=="Base.Wire" then
+                local roll1 = (ZombRand(5)+1)
+                local roll2 = (ZombRand(5)+1)
+                spawnItem:setUsedDelta(math.min(roll1, roll2)/10);
             end
         end
     else

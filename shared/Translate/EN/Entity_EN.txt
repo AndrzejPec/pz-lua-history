@@ -29,6 +29,8 @@ Entity_EN = {
     EC_CraftLogic_Tools = "Tools",
     EC_CraftLogic_Progress = "In Progress",
     EC_CraftLogic_Duration = "Time Required:\n%1",
+    EC_CraftLogic_Duration_Unknown = "Time Required: ??",
+    EC_CraftLogic_Inputs_Full = "Slots Full!",
     
     -- Tooltips
     EC_CraftLogicTooltip_NoCraftInProgress = "No craft in progress.",

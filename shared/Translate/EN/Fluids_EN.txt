@@ -1,13 +1,13 @@
 Fluids_EN = {
-    Fluid_Transfer_Fluids = "Transfer Liquids",
+    Fluid_Transfer_Fluids = "Transfer Liquid",
     Fluid_Info_Panel = "Container Info",
-    Fluid_Max_Transfer = "Max Transfer",
-    Fluid_Transferring = "Transferring",
+    Fluid_Max_Transfer = "Max Pour",
+    Fluid_Transferring = "Pouring",
     Fluid_Swap = "Switch",
-    Fluid_Transfer = "Transfer",
+    Fluid_Transfer = "Pour",
     Fluid_Close = "Cancel",
-    Fluid_Source = "Source",
-    Fluid_Target = "Target",
+    Fluid_Source = "Pouring From",
+    Fluid_Target = "Pouring To",
     Fluid_Unknown = "Unknown",
     Fluid_Capacity = "Capacity",
     Fluid_Stored = "Used",
@@ -15,7 +15,7 @@ Fluids_EN = {
     Fluid_Drag_Container = "Drag an item that can contain liquids here or click the icon.",
     Fluid_Dropbox_Remove = "Right-Click to remove, or drag a new item here.",
     Fluid_Options = "Liquid Options",
-    Fluid_Show_Info = "Show Info",
+    Fluid_Show_Info = "Container Info",
     Fluid_Items_Inventory = "Items need to be in inventory before dragging into panel.",
 
     Fluid_Empty = "Empty",
@@ -56,6 +56,10 @@ Fluids_EN = {
     Fluid_Poison_Medium = "Medium",
     Fluid_Poison_Mild = "Mild",
     Fluid_Poison_None = "None",
+
+    Fluid_Any = "Any %1"
+    Fluid_Any_Others = "Any %1 or Others"
+    Fluid_And_Others = "%1 or Others"
 
     Fluid_Category_Beverage = "Beverage",
     Fluid_Category_Water = "Water",
@@ -126,6 +130,8 @@ Fluids_EN = {
     Fluid_Container_LeatherWaterBag = "Leather Water Bag",
     Fluid_Container_LargeBucket = "Large Bucket",
 
+    Fluid_Name_Any = "Any Liquid",
+    
     Fluid_Name_Acid = "Acid",
     Fluid_Name_Alcohol = "Alcohol",
     Fluid_Name_AnimalBlood = "Animal Blood",
@@ -184,16 +190,16 @@ Fluids_EN = {
     Fluid_Name_TaintedWater = "Water",
     Fluid_Name_Tea = "Tea",
 
-    Fluid_Reason_Source_Null = "No valid source.",
-    Fluid_Reason_Target_Null = "No valid target.",
-    Fluid_Reason_Source_Empty = "Source is empty.",
-    Fluid_Reason_Target_Full = "Target is full.",
-    Fluid_Reason_Equal = "Source equals target.",
+    Fluid_Reason_Source_Null = "No valid container of liquid to pour from.",
+    Fluid_Reason_Target_Null = "No valid container to pour liquid into.",
+    Fluid_Reason_Source_Empty = "Nothing to pour.",
+    Fluid_Reason_Target_Full = "Container is full.",
+    Fluid_Reason_Equal = "Cannot pour into itself!",
     Fluid_Reason_Target_Locked = "Cannot pour into target container.",
     Fluid_Reason_Mixing_Locked = "Cannot mix these liquids.",
     Fluid_Reason_Target_Filter = "Cannot pour this liquid into target container.",
-    Fluid_Reason_Allowed = "Liquid transfer is allowed.",
-    Fluid_Reason_Transfer = "Liquid transfer in progress.",
+    Fluid_Reason_Allowed = "Liquid pouring is allowed.",
+    Fluid_Reason_Transfer = "Liquid pouring in progress.",
     Fluid_Name_CowMilk = "Cow's Milk",
     Fluid_Name_SheepMilk = "Sheep's Milk",
     Fluid_Name_AnimalMilk = "Animal's Milk",
